@@ -1,0 +1,51 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Definitions -->
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e40af;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="60" cy="60" r="58" fill="url(#logoGradient)"/>
+  
+  <!-- Inner circle -->
+  <circle cx="60" cy="60" r="50" fill="white" opacity="0.95"/>
+  
+  <!-- Thread pattern -->
+  <g stroke="url(#logoGradient)" stroke-width="1.5" fill="none" opacity="0.6">
+    <path d="M 25 40 Q 60 35 95 40" />
+    <path d="M 25 50 Q 60 45 95 50" />
+    <path d="M 25 60 Q 60 55 95 60" />
+    <path d="M 25 70 Q 60 65 95 70" />
+    <path d="M 25 80 Q 60 75 95 80" />
+    
+    <path d="M 40 25 Q 35 60 40 95" />
+    <path d="M 50 25 Q 45 60 50 95" />
+    <path d="M 60 25 Q 55 60 60 95" />
+    <path d="M 70 25 Q 65 60 70 95" />
+    <path d="M 80 25 Q 75 60 80 95" />
+  </g>
+  
+  <!-- Company initials -->
+  <text x="60" y="55" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="url(#logoGradient)" text-anchor="middle">
+    MBG
+  </text>
+  <text x="60" y="72" font-family="Arial, sans-serif" font-size="8" font-weight="600" fill="#6b7280" text-anchor="middle">
+    MIWARGI BERKILAU
+  </text>
+  <text x="60" y="82" font-family="Arial, sans-serif" font-size="6" font-weight="500" fill="#9ca3af" text-anchor="middle">
+    GARMENT
+  </text>
+  
+  <!-- Quality indicator -->
+  <circle cx="85" cy="35" r="8" fill="url(#accentGradient)"/>
+  <text x="85" y="39" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="white" text-anchor="middle">
+    Q
+  </text>
+</svg>

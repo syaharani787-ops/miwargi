@@ -1,0 +1,81 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Definitions for gradients -->
+  <defs>
+    <linearGradient id="blueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e40af;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="300" fill="white"/>
+  
+  <!-- Outer circle -->
+  <circle cx="150" cy="150" r="140" fill="url(#blueGradient)" opacity="0.1"/>
+  <circle cx="150" cy="150" r="130" fill="none" stroke="url(#blueGradient)" stroke-width="2"/>
+  
+  <!-- Main circle -->
+  <circle cx="150" cy="150" r="120" fill="url(#blueGradient)"/>
+  
+  <!-- Fabric weave pattern -->
+  <g stroke="url(#goldGradient)" stroke-width="1.5" fill="none" opacity="0.7">
+    <!-- Horizontal lines -->
+    <path d="M 60 100 Q 150 95 240 100" />
+    <path d="M 60 120 Q 150 115 240 120" />
+    <path d="M 60 140 Q 150 135 240 140" />
+    <path d="M 60 160 Q 150 155 240 160" />
+    <path d="M 60 180 Q 150 175 240 180" />
+    <path d="M 60 200 Q 150 195 240 200" />
+    
+    <!-- Vertical lines -->
+    <path d="M 100 60 Q 95 150 100 240" />
+    <path d="M 120 60 Q 115 150 120 240" />
+    <path d="M 140 60 Q 135 150 140 240" />
+    <path d="M 160 60 Q 155 150 160 240" />
+    <path d="M 180 60 Q 175 150 180 240" />
+    <path d="M 200 60 Q 195 150 200 240" />
+  </g>
+  
+  <!-- Central emblem -->
+  <circle cx="150" cy="150" r="80" fill="white" opacity="0.9"/>
+  
+  <!-- Company initials -->
+  <text x="150" y="145" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="url(#blueGradient)" text-anchor="middle">
+    MIWARGI
+  </text>
+  <text x="150" y="175" font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="url(#goldGradient)" text-anchor="middle">
+    BERKILAU
+  </text>
+  <text x="150" y="195" font-family="Arial, sans-serif" font-size="18" font-weight="500" fill="#6b7280" text-anchor="middle">
+    GARMENT
+  </text>
+  
+  <!-- Decorative elements -->
+  <g fill="url(#goldGradient)" opacity="0.8">
+    <!-- Top decoration -->
+    <path d="M 150 40 L 145 50 L 155 50 Z"/>
+    <!-- Bottom decoration -->
+    <path d="M 150 260 L 145 250 L 155 250 Z"/>
+    <!-- Left decoration -->
+    <path d="M 40 150 L 50 145 L 50 155 Z"/>
+    <!-- Right decoration -->
+    <path d="M 260 150 L 250 145 L 250 155 Z"/>
+  </g>
+  
+  <!-- Quality badge -->
+  <g transform="translate(220, 80)">
+    <circle cx="0" cy="0" r="25" fill="url(#goldGradient)"/>
+    <text x="0" y="5" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">
+      Q
+    </text>
+  </g>
+  
+  <!-- Established year -->
+  <text x="150" y="280" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">
+    EST. 2024
+  </text>
+</svg>
